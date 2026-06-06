@@ -1,0 +1,6 @@
+{
+  "name": "Grade 3 Science Exam Prep",
+  "description": "Interactive study app for 3rd grade science with electricity, plants, trivia, and practice exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
